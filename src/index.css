@@ -1,0 +1,109 @@
+:root {
+  --teal: #084c64; /* buttons plus text */
+  --teal-hover: #0b6585; /* button when mouse is hovering over it*/
+  --teal-light: #3f8aa6; /* reset button border */
+  --background: #eef5f7; /* page bg */
+  --card: #ffffff; /* table bg */
+  --border: #cfe1e8; /* table outline */
+  --border-light: #e2edf1; /* lines in between the table rows */
+  --reset-hover: #dcebf0; /* RESET button when the mouse is hovering over it, diff from the other hover*/
+
+  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  color: var(--teal);
+  background: var(--background);
+}
+
+body {
+  margin: 0;
+}
+
+.app {
+  max-width: 480px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+  text-align: center;
+}
+
+h1 {
+  margin: 0;
+}
+
+.date {
+  margin: 0.25rem 0 1.25rem;
+  opacity: 0.7;
+}
+
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.75rem;
+  margin-bottom: 1.25rem;
+}
+
+.drink-button {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.3rem;
+  padding: 1rem 0.5rem;
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--card);
+  background: var(--teal);
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+}
+
+.drink-button:hover {
+  background: var(--teal-hover);
+}
+
+.drink-button:active {
+  transform: scale(0.96);
+}
+
+.emoji {
+  font-size: 1.8rem;
+}
+
+.empty {
+  font-style: italic;
+  opacity: 0.7;
+}
+
+.stats {
+  width: 100%;
+  border-collapse: collapse;
+  background: var(--card);
+  border: 1px solid var(--border);
+}
+
+.stats td {
+  padding: 0.6rem 1rem;
+  text-align: left;
+  border-bottom: 1px solid var(--border-light);
+}
+
+.stats tr:last-child td {
+  border-bottom: none;
+  font-weight: 700;
+}
+
+.stats .value {
+  text-align: right;
+}
+
+.reset {
+  margin-top: 1rem;
+  background: none;
+  border: 1px solid var(--teal-light);
+  color: var(--teal);
+  padding: 0.4rem 0.9rem;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.reset:hover {
+  background: var(--reset-hover);
+}
